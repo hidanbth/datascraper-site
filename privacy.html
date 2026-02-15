@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy — Data Scraper</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, sans-serif;
+            background: #0a0a0f;
+            color: #d4d4d8;
+            line-height: 1.8;
+            padding: 40px 24px
+        }
+
+        .container {
+            max-width: 720px;
+            margin: 0 auto
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 48px;
+            padding-bottom: 32px;
+            border-bottom: 1px solid #1e1e24
+        }
+
+        .header img {
+            width: 56px;
+            height: 56px;
+            border-radius: 14px;
+            margin-bottom: 16px
+        }
+
+        .header h1 {
+            font-size: 28px;
+            font-weight: 700;
+            color: #fff;
+            margin-bottom: 4px
+        }
+
+        .header .updated {
+            font-size: 13px;
+            color: #52525b
+        }
+
+        h2 {
+            font-size: 20px;
+            font-weight: 700;
+            color: #e4e4e7;
+            margin: 36px 0 12px;
+            padding-top: 8px
+        }
+
+        h3 {
+            font-size: 16px;
+            font-weight: 600;
+            color: #c4b5fd;
+            margin: 24px 0 8px
+        }
+
+        p {
+            margin-bottom: 14px;
+            color: #a1a1aa;
+            font-size: 15px
+        }
+
+        ul {
+            margin: 8px 0 16px 24px;
+            color: #a1a1aa;
+            font-size: 15px
+        }
+
+        li {
+            margin-bottom: 6px
+        }
+
+        strong {
+            color: #e4e4e7
+        }
+
+        a {
+            color: #818cf8;
+            text-decoration: none
+        }
+
+        a:hover {
+            text-decoration: underline
+        }
+
+        .highlight {
+            background: #1e1b4b;
+            border: 1px solid #312e81;
+            border-radius: 10px;
+            padding: 16px 20px;
+            margin: 16px 0;
+            font-size: 14px;
+            color: #c4b5fd
+        }
+
+        .footer {
+            margin-top: 48px;
+            padding-top: 24px;
+            border-top: 1px solid #1e1e24;
+            text-align: center;
+            font-size: 13px;
+            color: #3f3f46
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <img src="icons/icon128.png" alt="Data Scraper">
+            <h1>Data Scraper — Privacy Policy</h1>
+            <div class="updated">Last updated: February 15, 2026</div>
+        </div>
+
+        <div class="highlight">
+            <strong>Summary:</strong> Data Scraper processes all data locally in your browser. We do not collect,
+            transmit, or store any personal data on external servers. Your scraped data never leaves your device.
+        </div>
+
+        <h2>1. Introduction</h2>
+        <p>This Privacy Policy describes how the Data Scraper Chrome extension ("Extension", "we", "our") handles user
+            data. We are committed to protecting your privacy and being transparent about our data practices.</p>
+
+        <h2>2. Data We Access</h2>
+        <p>To provide its core functionality, the Extension accesses the following types of data:</p>
+
+        <h3>2.1 Web Page Content</h3>
+        <p>When you activate the Extension on a webpage, it reads the page's HTML content to detect and extract
+            structured data such as tables, lists, emails, and images. This processing happens <strong>entirely within
+                your browser</strong>.</p>
+
+        <h3>2.2 Browsing Activity (Active Tab Only)</h3>
+        <p>The Extension accesses only the currently active tab when you explicitly click the Extension icon or use its
+            features. We do <strong>not</strong> monitor your browsing history or track websites you visit in the
+            background.</p>
+
+        <h3>2.3 Locally Stored Data</h3>
+        <p>The Extension stores the following data locally on your device using Chrome's built-in storage API
+            (<code>chrome.storage.sync</code> and <code>chrome.storage.local</code>):</p>
+        <ul>
+            <li><strong>User preferences</strong> — theme, display settings</li>
+            <li><strong>Subscription status</strong> — your current plan (Free, Pro, or Team)</li>
+            <li><strong>Scrape history</strong> — recent scrape metadata (URL, row count, date) and a preview of the
+                last 100 rows per scrape, stored locally</li>
+            <li><strong>Column templates</strong> — saved column configurations you create</li>
+            <li><strong>Schedule settings</strong> — any scheduled scraping configurations</li>
+        </ul>
+
+        <h2>3. Data We Do NOT Collect</h2>
+        <div class="highlight">
+            We do <strong>not</strong>:
+            <ul style="margin-top:8px;margin-bottom:0">
+                <li>Collect or transmit personal information to external servers</li>
+                <li>Track your browsing activity across websites</li>
+                <li>Sell, share, or transfer user data to third parties</li>
+                <li>Use data for advertising, analytics, or profiling</li>
+                <li>Use data to determine creditworthiness or for lending purposes</li>
+                <li>Store scraped data on our servers — all data stays on your device</li>
+                <li>Use remote code or load external scripts that process your data</li>
+            </ul>
+        </div>
+
+        <h2>4. Permissions Explained</h2>
+        <p>The Extension requests the following Chrome permissions:</p>
+        <ul>
+            <li><strong>activeTab</strong> — Access the current page's content when you click the Extension icon</li>
+            <li><strong>storage</strong> — Save your preferences and subscription status locally</li>
+            <li><strong>scripting</strong> — Inject content scripts to parse and detect data on web pages</li>
+            <li><strong>tabs</strong> — Navigate between pages during multi-page crawling</li>
+            <li><strong>downloads</strong> — Save exported files (CSV, JSON, Excel) to your device</li>
+            <li><strong>alarms</strong> — Schedule periodic scraping tasks</li>
+            <li><strong>Host permissions (all URLs)</strong> — The Extension works on any website you choose to scrape
+            </li>
+        </ul>
+
+        <h2>5. Payment Processing</h2>
+        <p>For paid plans (Pro and Team), payments are processed entirely by <strong>PayPal</strong>. We do not collect,
+            store, or have access to your payment card details. PayPal's own privacy policy governs how they handle your
+            payment data. Your subscription status (plan type and activation date) is stored locally on your device.</p>
+
+        <h2>6. Data Security</h2>
+        <p>Since all data processing occurs locally within your browser, your data is protected by your device's own
+            security measures. Chrome's storage APIs use your browser profile's encryption. We do not operate servers
+            that could be compromised.</p>
+
+        <h2>7. Children's Privacy</h2>
+        <p>The Extension is not directed at children under 13. We do not knowingly collect data from children.</p>
+
+        <h2>8. Changes to This Policy</h2>
+        <p>We may update this Privacy Policy from time to time. Changes will be reflected in the "Last updated" date at
+            the top. Continued use of the Extension after changes constitutes acceptance.</p>
+
+        <h2>9. Contact</h2>
+        <p>If you have questions about this Privacy Policy or the Extension's data practices, please contact us at:</p>
+        <p><strong>Email:</strong> <a href="mailto:iboutahar91@gmail.com">iboutahar91@gmail.com</a></p>
+
+        <div class="footer">
+            &copy; 2026 Data Scraper. All rights reserved.
+        </div>
+    </div>
+</body>
+
+</html>
